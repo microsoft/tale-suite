@@ -462,6 +462,10 @@ code { font-family: inherit; }
   text-align: center;
 }
 
+/* Three-column 500-step table: Model first, so it gets the widest column */
+#tab6-subtab3 .model-scores th, #tab6-subtab3 .model-scores td { width: 25%; }
+#tab6-subtab3 .model-scores th:first-child, #tab6-subtab3 .model-scores td:first-child { width: 50%; }
+
 /* Responsive adjustments for simplified table */
 @media screen and (max-width: 768px) {
   .simplified-table-container .model-scores th:nth-child(1),
