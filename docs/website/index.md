@@ -1,9 +1,27 @@
 ---
 layout: default
-title: <strong><em>T A L E S</em>
-description: "<em>the</em> <strong><em>T</em></strong><em>ext</em> <strong><em>A</em></strong><em>dventure</em> <strong><em>L</em></strong><em>earning</em> <strong><em>E</em></strong><em>nvironment</em> <strong><em>S</em></strong><em>uite</em>"
+title: TALES
+description: Text Adventure Learning Environment Suite
 ---
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<div class="headlines">
+    <div>
+        <h3>Synthetic worlds are saturated; long-horizon Jericho is not</h3>
+        <p>Top agents score <strong>96.3–100%</strong> on the four synthetic frameworks but at most <strong>24.9%</strong> on the 54 human-written Jericho games within 100 moves, where a walkthrough reaches 58.2%.</p>
+    </div>
+    <div>
+        <h3>Leaked information inflates text-game scores</h3>
+        <p>Qwen3-8B scores <strong>39%</strong> on TextWorld when the prompt lists the admissible actions, as verl-agent's does, and <strong>18%</strong> with TALES, which gives it nothing but the game.</p>
+    </div>
+    <div>
+        <h3>Five times the moves nearly triples the score</h3>
+        <p>With 500 moves, gpt-6-astra climbs from 24.9% to <strong>66.9%</strong> on Jericho, still short of the walkthrough's 95.8%. In 29 of the 54 games, no gpt-6-astra seed reaches the maximum score.</p>
+    </div>
+    <div>
+        <h3>Three atomic competencies, each with a recognizable failure</h3>
+        <p>Agents repeat refused commands (Rule Learning), act on things that aren't there (Situated Awareness) and wander until the moves run out (Strategic Action). Replaying all <strong>47,022</strong> trajectories against the game's own state flags the first two automatically.</p>
+    </div>
+</div>
 <div class="tab-container">
     <div class="tabs">
         <button class="tab-button active" onclick="openTab(event, 'tab6')">Leaderboard</button>
@@ -18,10 +36,13 @@ description: "<em>the</em> <strong><em>T</em></strong><em>ext</em> <strong><em>A
     <!-- Content for main tab without nested tabs -->
      <div class="abstract-container">
     <p class="abstract-tagline">Abstract</p>
-    <p>Reasoning is an essential skill to enable Large Language Models (LLMs) to interact with the world. As tasks become more complex, they demand increasingly sophisticated and diverse reasoning capabilities for sequential decision-making, requiring structured reasoning over the context history to determine the next best action.
-    We introduce <strong><em>TALES</em></strong>, a diverse collection of synthetic and human-written text-adventure games designed to challenge and evaluate diverse reasoning capabilities.
-    We present results over a range of LLMs, open- and closed-weights, performing a qualitative analysis on the top performing models.
-    Despite an impressive showing on synthetic games, even the top LLM-driven agents fail to achieve 12% on games designed for human enjoyment</p>
+    <p>While Large Language Models (LLMs) are increasingly deployed as agents to complete complex real-world tasks, assessing their baseline agentic capabilities remains challenging.
+    Many existing benchmarks for LLM agents require the model to operate through structured interfaces that sit one layer removed from natural language, making it difficult to distinguish failures of interface interpretation from genuine limitations in agentic capability.
+    Because they rely entirely on grounded, natural-language interaction, text-adventure games serve as a prime sandbox for evaluating these capabilities.
+    However, current implementations in popular benchmarks obscure performance through the leakage of privileged information or through scaffolding modifications to the tasks themselves.
+    To solve this, we introduce <strong><em>TALES</em></strong>, a diverse collection of synthetic and human-written text-adventure games, presented in their canonical forms, designed to evaluate baseline agentic competencies in progressively more challenging environments.
+    We present results over a range of LLMs, open- and closed-weight; evaluate when and where current models fail as agents; and perform a qualitative analysis of top agents to identify key failure modes.
+    Despite an impressive showing on synthetic games, even the top LLM-driven agents fail to achieve 25% on games designed for human enjoyment within 100 steps.</p>
 </div>
     <!-- <video controls autoplay muted loop width="100%" poster="assets/figs/figure1_eric.png">
         <source src="assets/videos/figure1v4.mp4" type="video/mp4">
@@ -30,6 +51,15 @@ description: "<em>the</em> <strong><em>T</em></strong><em>ext</em> <strong><em>A
     </video> -->
     <img src="assets/figs/figure1_eric.png" alt="figure1" />
     <p id="main-description">An example of an agent playing through a text-adventure game. Thought traces are fabricated for illustration. For text-adventure games, due to their length and the variety of puzzles required for progression, players must make use of a range of different reasoning skills to solve roadblocks and continue through the game. Because of the long-range, causal dependencies often found in these games, a single mistake at any step can lead to a breakdown in gameplay later on.</p>
+    <div class="abstract-container">
+    <p class="abstract-tagline">Cite TALES</p>
+<pre><code>{% raw %}@inproceedings{cui2026tales,
+  title     = {{TALES}: Text Adventure Learning Environment Suite},
+  author    = {Cui, Christopher Zhang and Yuan, Xingdi and Xiao, Ziang and Ammanabrolu, Prithviraj and C{\^o}t{\'e}, Marc-Alexandre},
+  booktitle = {The Fortieth Annual Conference on Neural Information Processing Systems, Track on Evaluations and Datasets},
+  year      = {2026}
+}{% endraw %}</code></pre>
+    </div>
 </div>
 
 <div id="tab2" class="tab-content">
@@ -216,7 +246,7 @@ description: "<em>the</em> <strong><em>T</em></strong><em>ext</em> <strong><em>A
 <div class="environment-image-container">
         <img class="environment-image" src="assets/figs/jericho_image.png" alt="jericho image" style="width: 70%;" />
     </div>
-        <p>Jericho is a suite of 55 human-written, interactive fiction games.
+        <p>Jericho is a suite of 54 human-written, interactive fiction games.
         We consider Jericho to be the most difficult framework due to the length and complexity of many of the games. Some can be completed within 17 steps while some others require over 500 steps.
         Those games also cover an extremely wide range of genres and styles and lack the consistency of many other text-game environment suites designed for evaluating agents.
         For example, '9:05' follows the morning of an ordinary office worker where 'Anchorhead' is a Lovecraftian Horror Story.</p>
@@ -237,11 +267,12 @@ description: "<em>the</em> <strong><em>T</em></strong><em>ext</em> <strong><em>A
 
 <div id="tab6" class="tab-content">
     <!-- Insert Tab 5 content here -->
-    <p>All LLM Scores can be found below. For the graphs in other visualizations, we used only the top 10 models. All scores are displayed as percentages.</p>
+    <p>Scores of all 76 configurations at 100 steps, from the paper's Appendix A. The graphs in the other tabs show the top 10. All scores are percentages.</p>
 
     <div class="nested-tabs">
         <button class="nested-tab-button active" onclick="openNestedTab(event, 'tab6-subtab1')">Overview</button>
         <button class="nested-tab-button" onclick="openNestedTab(event, 'tab6-subtab2')">Per Framework</button>
+        <button class="nested-tab-button" onclick="openNestedTab(event, 'tab6-subtab3')">Jericho at 500 Steps</button>
     </div>
 
 <div id="tab6-subtab1" class="nested-tab-content active">
@@ -255,6 +286,41 @@ description: "<em>the</em> <strong><em>T</em></strong><em>ext</em> <strong><em>A
         {% include table.md %}
     </div>
 </div>
+
+<div id="tab6-subtab3" class="nested-tab-content">
+    <p>The two strongest models at the time of writing, run on all 54 Jericho games for 500 steps over 5 seeds with maximum reasoning effort.</p>
+    <div class="responsive-table simplified-table-container">
+<div class="table-container">
+<table class="model-scores simplified-scores">
+    <thead>
+    <tr>
+        <th>Model</th>
+        <th>Jericho, 100 Steps</th>
+        <th>Jericho, 500 Steps</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td><strong>gpt-6-astra</strong></td>
+        <td>24.9%</td>
+        <td>66.9%</td>
+    </tr>
+    <tr>
+        <td><strong>claude-opus-5.5</strong></td>
+        <td>20.0%</td>
+        <td>57.0%</td>
+    </tr>
+    <tr>
+        <td><em>Walkthrough</em></td>
+        <td>58.2%</td>
+        <td>95.8%</td>
+    </tr>
+    </tbody>
+</table>
+</div>
+    </div>
+</div>
+<p>* Submits each action through an action tool. † One seed; all other configurations have 5 seeds. (1024): reasoning capped at 1024 tokens; (thinking), (low), (medium), (high): reasoning effort.</p>
 </div>
 
 </div>
