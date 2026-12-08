@@ -8,10 +8,73 @@
         <th>Alfworld</th>
         <th>Scienceworld</th>
         <th>Jericho</th>
-        <th>Overall</th>
+        <th>TALES Score</th>
     </tr>
     </thead>
     <tbody>
+    <tr>
+        <td><strong>claude-fable-5 (thinking)*†</strong></td>
+        <td>100.0%</td>
+        <td>100.0%</td>
+        <td>100.0%</td>
+        <td>93.3%</td>
+        <td>22.8%</td>
+        <td>64.2%</td>
+    </tr>
+    <tr>
+        <td><strong>claude-opus-5 (thinking)*</strong></td>
+        <td>100.0%</td>
+        <td>96.8%</td>
+        <td>100.0%</td>
+        <td>95.0%</td>
+        <td>22.2%</td>
+        <td>63.9%</td>
+    </tr>
+    <tr>
+        <td><strong>claude-opus-4.7 (thinking)*</strong></td>
+        <td>100.0%</td>
+        <td>96.8%</td>
+        <td>100.0%</td>
+        <td>96.3%</td>
+        <td>19.0%</td>
+        <td>62.8%</td>
+    </tr>
+    <tr>
+        <td><strong>gpt-5.4 (thinking)</strong></td>
+        <td>100.0%</td>
+        <td>94.7%</td>
+        <td>100.0%</td>
+        <td>95.2%</td>
+        <td>16.9%</td>
+        <td>61.3%</td>
+    </tr>
+    <tr>
+        <td><strong>claude-opus-4.6 (thinking)*</strong></td>
+        <td>100.0%</td>
+        <td>98.6%</td>
+        <td>100.0%</td>
+        <td>91.0%</td>
+        <td>17.8%</td>
+        <td>61.2%</td>
+    </tr>
+    <tr>
+        <td><strong>claude-opus-4.8 (thinking)*</strong></td>
+        <td>100.0%</td>
+        <td>97.4%</td>
+        <td>100.0%</td>
+        <td>91.6%</td>
+        <td>17.3%</td>
+        <td>61.0%</td>
+    </tr>
+    <tr>
+        <td><strong>claude-opus-4.5 (thinking)</strong></td>
+        <td>100.0%</td>
+        <td>89.1%</td>
+        <td>100.0%</td>
+        <td>94.0%</td>
+        <td>16.8%</td>
+        <td>60.3%</td>
+    </tr>
     <tr>
         <td><strong>o3 (medium)</strong></td>
         <td>100.0%</td>
@@ -22,7 +85,25 @@
         <td>58.7%</td>
     </tr>
     <tr>
-        <td>o3 (high)</td>
+        <td><strong>gpt-5.6-terra (thinking)</strong></td>
+        <td>98.7%</td>
+        <td>81.9%</td>
+        <td>100.0%</td>
+        <td>94.6%</td>
+        <td>14.5%</td>
+        <td>58.4%</td>
+    </tr>
+    <tr>
+        <td><strong>gpt-5.1 (thinking)</strong></td>
+        <td>99.5%</td>
+        <td>89.8%</td>
+        <td>91.7%</td>
+        <td>90.2%</td>
+        <td>16.1%</td>
+        <td>58.2%</td>
+    </tr>
+    <tr>
+        <td><strong>o3 (high)</strong></td>
         <td>100.0%</td>
         <td>89.6%</td>
         <td>81.7%</td>
@@ -31,7 +112,43 @@
         <td>58.0%</td>
     </tr>
     <tr>
-        <td>o3 (low)</td>
+        <td><strong>claude-sonnet-4.6 (thinking)</strong></td>
+        <td>100.0%</td>
+        <td>90.5%</td>
+        <td>100.0%</td>
+        <td>88.7%</td>
+        <td>13.0%</td>
+        <td>57.5%</td>
+    </tr>
+    <tr>
+        <td><strong>gpt-5 (thinking)</strong></td>
+        <td>100.0%</td>
+        <td>75.5%</td>
+        <td>93.3%</td>
+        <td>91.8%</td>
+        <td>17.2%</td>
+        <td>57.5%</td>
+    </tr>
+    <tr>
+        <td><strong>kimi-k2.6 (thinking)</strong></td>
+        <td>100.0%</td>
+        <td>88.5%</td>
+        <td>96.7%</td>
+        <td>86.9%</td>
+        <td>14.4%</td>
+        <td>57.1%</td>
+    </tr>
+    <tr>
+        <td><strong>gpt-5.6-luna (thinking)</strong></td>
+        <td>100.0%</td>
+        <td>87.1%</td>
+        <td>88.3%</td>
+        <td>91.4%</td>
+        <td>9.9%</td>
+        <td>55.2%</td>
+    </tr>
+    <tr>
+        <td><strong>o3 (low)</strong></td>
         <td>99.1%</td>
         <td>89.8%</td>
         <td>70.0%</td>
@@ -40,16 +157,34 @@
         <td>54.8%</td>
     </tr>
     <tr>
-        <td>claude-3.7-sonnet (thinking)</td>
+        <td><strong>claude-4-sonnet</strong></td>
+        <td>99.6%</td>
+        <td>78.4%</td>
+        <td>91.7%</td>
+        <td>87.0%</td>
+        <td>12.3%</td>
+        <td>54.3%</td>
+    </tr>
+    <tr>
+        <td><strong>kimi-k2.5 (thinking)</strong></td>
+        <td>99.1%</td>
+        <td>83.0%</td>
+        <td>88.3%</td>
+        <td>86.4%</td>
+        <td>11.2%</td>
+        <td>53.9%</td>
+    </tr>
+    <tr>
+        <td><strong>claude-3.7-sonnet (1024)</strong></td>
         <td>97.3%</td>
-        <td>91.3%</td>
+        <td>91.4%</td>
         <td>83.3%</td>
         <td>76.5%</td>
         <td>12.5%</td>
         <td>52.5%</td>
     </tr>
     <tr>
-        <td>claude-3.7-sonnet</td>
+        <td><strong>claude-3.7-sonnet</strong></td>
         <td>97.3%</td>
         <td>95.8%</td>
         <td>81.7%</td>
@@ -58,7 +193,7 @@
         <td>52.1%</td>
     </tr>
     <tr>
-        <td>claude-3.5-sonnet-latest</td>
+        <td><strong>claude-3.5-sonnet-latest</strong></td>
         <td>95.5%</td>
         <td>81.6%</td>
         <td>75.0%</td>
@@ -67,16 +202,61 @@
         <td>50.4%</td>
     </tr>
     <tr>
-        <td>gpt-4.1</td>
+        <td><strong>gpt-4.1</strong></td>
         <td>95.3%</td>
-        <td>92.5%</td>
+        <td>92.6%</td>
         <td>83.3%</td>
         <td>76.1%</td>
         <td>6.8%</td>
         <td>49.9%</td>
     </tr>
     <tr>
-        <td>o1</td>
+        <td><strong>grok-4.3 (thinking)</strong></td>
+        <td>96.4%</td>
+        <td>61.1%</td>
+        <td>96.7%</td>
+        <td>83.2%</td>
+        <td>9.0%</td>
+        <td>49.9%</td>
+    </tr>
+    <tr>
+        <td><strong>Qwen3.5-122B-A10B (1024)</strong></td>
+        <td>91.5%</td>
+        <td>83.4%</td>
+        <td>63.3%</td>
+        <td>76.5%</td>
+        <td>7.6%</td>
+        <td>46.8%</td>
+    </tr>
+    <tr>
+        <td><strong>Qwen3.5-27B (1024)</strong></td>
+        <td>92.0%</td>
+        <td>86.1%</td>
+        <td>75.0%</td>
+        <td>68.6%</td>
+        <td>7.7%</td>
+        <td>46.5%</td>
+    </tr>
+    <tr>
+        <td><strong>gpt-5-mini (thinking)</strong></td>
+        <td>94.7%</td>
+        <td>61.9%</td>
+        <td>61.7%</td>
+        <td>82.7%</td>
+        <td>9.5%</td>
+        <td>46.5%</td>
+    </tr>
+    <tr>
+        <td><strong>Qwen3.6-27B (1024)</strong></td>
+        <td>94.0%</td>
+        <td>89.5%</td>
+        <td>70.0%</td>
+        <td>68.5%</td>
+        <td>6.2%</td>
+        <td>45.9%</td>
+    </tr>
+    <tr>
+        <td><strong>o1 (high)</strong></td>
         <td>97.8%</td>
         <td>70.2%</td>
         <td>28.3%</td>
@@ -85,7 +265,16 @@
         <td>44.2%</td>
     </tr>
     <tr>
-        <td>gpt-4o</td>
+        <td><strong>claude-sonnet-4.5</strong></td>
+        <td>100.0%</td>
+        <td>71.4%</td>
+        <td>83.3%</td>
+        <td>56.7%</td>
+        <td>8.6%</td>
+        <td>43.5%</td>
+    </tr>
+    <tr>
+        <td><strong>gpt-4o</strong></td>
         <td>83.6%</td>
         <td>80.6%</td>
         <td>56.7%</td>
@@ -94,7 +283,7 @@
         <td>40.6%</td>
     </tr>
     <tr>
-        <td>claude-3.5-haiku</td>
+        <td><strong>claude-3.5-haiku</strong></td>
         <td>94.9%</td>
         <td>79.8%</td>
         <td>26.7%</td>
@@ -103,7 +292,16 @@
         <td>39.6%</td>
     </tr>
     <tr>
-        <td>Llama-3.1-405B-Instruct</td>
+        <td><strong>Qwen3.6-35B-A3B (1024)</strong></td>
+        <td>81.7%</td>
+        <td>73.4%</td>
+        <td>41.7%</td>
+        <td>59.8%</td>
+        <td>2.8%</td>
+        <td>36.4%</td>
+    </tr>
+    <tr>
+        <td><strong>Llama-3.1-405B-Instruct</strong></td>
         <td>90.9%</td>
         <td>79.2%</td>
         <td>31.7%</td>
@@ -112,7 +310,16 @@
         <td>36.4%</td>
     </tr>
     <tr>
-        <td>gemini-2.0-flash</td>
+        <td><strong>gemma-4-31b-it (1024)</strong></td>
+        <td>86.4%</td>
+        <td>57.6%</td>
+        <td>60.0%</td>
+        <td>46.7%</td>
+        <td>6.9%</td>
+        <td>35.1%</td>
+    </tr>
+    <tr>
+        <td><strong>gemini-2.0-flash</strong></td>
         <td>80.8%</td>
         <td>76.1%</td>
         <td>20.0%</td>
@@ -121,7 +328,7 @@
         <td>35.0%</td>
     </tr>
     <tr>
-        <td>Qwen3-32B</td>
+        <td><strong>Qwen3-32B (1024)</strong></td>
         <td>79.5%</td>
         <td>68.9%</td>
         <td>48.3%</td>
@@ -130,7 +337,7 @@
         <td>34.3%</td>
     </tr>
     <tr>
-        <td>Llama-3.3-70B-Instruct</td>
+        <td><strong>Llama-3.3-70B-Instruct</strong></td>
         <td>69.6%</td>
         <td>77.2%</td>
         <td>15.0%</td>
@@ -139,7 +346,7 @@
         <td>32.8%</td>
     </tr>
     <tr>
-        <td>Llama-3.1-70B-Instruct</td>
+        <td><strong>Llama-3.1-70B-Instruct</strong></td>
         <td>65.6%</td>
         <td>81.9%</td>
         <td>8.3%</td>
@@ -148,7 +355,7 @@
         <td>32.0%</td>
     </tr>
     <tr>
-        <td>Qwen2.5-72B-Instruct</td>
+        <td><strong>Qwen2.5-72B-Instruct</strong></td>
         <td>76.5%</td>
         <td>83.8%</td>
         <td>36.7%</td>
@@ -157,7 +364,16 @@
         <td>30.7%</td>
     </tr>
     <tr>
-        <td>Mistral-Large-Instruct-2407</td>
+        <td><strong>Qwen3.5-9B (1024)</strong></td>
+        <td>73.3%</td>
+        <td>72.6%</td>
+        <td>18.3%</td>
+        <td>47.4%</td>
+        <td>3.5%</td>
+        <td>30.5%</td>
+    </tr>
+    <tr>
+        <td><strong>Mistral-Large-Instruct-2407</strong></td>
         <td>82.4%</td>
         <td>68.3%</td>
         <td>6.7%</td>
@@ -166,7 +382,25 @@
         <td>30.3%</td>
     </tr>
     <tr>
-        <td>gpt-4.1-mini</td>
+        <td><strong>o3-mini (high)</strong></td>
+        <td>83.9%</td>
+        <td>61.3%</td>
+        <td>11.7%</td>
+        <td>48.1%</td>
+        <td>5.0%</td>
+        <td>30.1%</td>
+    </tr>
+    <tr>
+        <td><strong>MiniMax-M2.7 (1024)</strong></td>
+        <td>64.0%</td>
+        <td>30.4%</td>
+        <td>21.7%</td>
+        <td>55.3%</td>
+        <td>6.4%</td>
+        <td>27.8%</td>
+    </tr>
+    <tr>
+        <td><strong>gpt-4.1-mini</strong></td>
         <td>62.1%</td>
         <td>74.5%</td>
         <td>5.0%</td>
@@ -175,7 +409,34 @@
         <td>27.1%</td>
     </tr>
     <tr>
-        <td>gpt-4o-mini</td>
+        <td><strong>Llama-3.3-Nemotron-Super-49B-v1 (1024)</strong></td>
+        <td>65.8%</td>
+        <td>78.9%</td>
+        <td>16.7%</td>
+        <td>26.5%</td>
+        <td>2.8%</td>
+        <td>25.1%</td>
+    </tr>
+    <tr>
+        <td><strong>gpt-5.4-nano (thinking)</strong></td>
+        <td>69.7%</td>
+        <td>67.9%</td>
+        <td>5.0%</td>
+        <td>35.8%</td>
+        <td>2.2%</td>
+        <td>24.9%</td>
+    </tr>
+    <tr>
+        <td><strong>Qwen3-30B-A3B (1024)</strong></td>
+        <td>55.5%</td>
+        <td>58.2%</td>
+        <td>16.7%</td>
+        <td>31.5%</td>
+        <td>3.0%</td>
+        <td>22.9%</td>
+    </tr>
+    <tr>
+        <td><strong>gpt-4o-mini</strong></td>
         <td>56.5%</td>
         <td>73.6%</td>
         <td>0.0%</td>
@@ -184,7 +445,16 @@
         <td>21.8%</td>
     </tr>
     <tr>
-        <td>Llama-4-Scout-17B-16E-Instruct</td>
+        <td><strong>claude-haiku-4.5</strong></td>
+        <td>35.5%</td>
+        <td>54.3%</td>
+        <td>0.0%</td>
+        <td>30.5%</td>
+        <td>5.4%</td>
+        <td>19.9%</td>
+    </tr>
+    <tr>
+        <td><strong>Llama-4-Scout-17B-16E-Instruct</strong></td>
         <td>41.1%</td>
         <td>68.4%</td>
         <td>0.0%</td>
@@ -193,7 +463,34 @@
         <td>19.8%</td>
     </tr>
     <tr>
-        <td>Llama-4-Maverick-17B-128E-Instruct-</td>
+        <td><strong>Qwen3.5-4B (1024)</strong></td>
+        <td>37.7%</td>
+        <td>63.8%</td>
+        <td>0.0%</td>
+        <td>27.9%</td>
+        <td>1.8%</td>
+        <td>19.1%</td>
+    </tr>
+    <tr>
+        <td><strong>gpt-5-nano (thinking)</strong></td>
+        <td>50.1%</td>
+        <td>41.3%</td>
+        <td>1.7%</td>
+        <td>32.0%</td>
+        <td>1.7%</td>
+        <td>18.3%</td>
+    </tr>
+    <tr>
+        <td><strong>gpt-oss-20b (thinking)</strong></td>
+        <td>60.6%</td>
+        <td>45.1%</td>
+        <td>0.0%</td>
+        <td>25.7%</td>
+        <td>1.6%</td>
+        <td>17.9%</td>
+    </tr>
+    <tr>
+        <td><strong>Llama-4-Maverick-17B-128E-Instruct-FP8</strong></td>
         <td>43.5%</td>
         <td>56.1%</td>
         <td>8.3%</td>
@@ -202,7 +499,7 @@
         <td>15.5%</td>
     </tr>
     <tr>
-        <td>Mistral-Small-Instruct-2409</td>
+        <td><strong>Mistral-Small-Instruct-2409</strong></td>
         <td>56.1%</td>
         <td>27.3%</td>
         <td>0.0%</td>
@@ -211,7 +508,16 @@
         <td>14.8%</td>
     </tr>
     <tr>
-        <td>Llama-3.1-8B-Instruct</td>
+        <td><strong>DeepSeek-V4-Flash (1024)</strong></td>
+        <td>31.3%</td>
+        <td>42.7%</td>
+        <td>1.7%</td>
+        <td>17.7%</td>
+        <td>4.6%</td>
+        <td>14.7%</td>
+    </tr>
+    <tr>
+        <td><strong>Llama-3.1-8B-Instruct</strong></td>
         <td>29.7%</td>
         <td>50.3%</td>
         <td>0.0%</td>
@@ -220,7 +526,7 @@
         <td>13.9%</td>
     </tr>
     <tr>
-        <td>DeepSeek-R1</td>
+        <td><strong>DeepSeek-R1 (1024)</strong></td>
         <td>37.1%</td>
         <td>38.6%</td>
         <td>0.0%</td>
@@ -229,7 +535,7 @@
         <td>12.4%</td>
     </tr>
     <tr>
-        <td>Qwen2.5-7B-Instruct</td>
+        <td><strong>Qwen2.5-7B-Instruct</strong></td>
         <td>27.7%</td>
         <td>45.6%</td>
         <td>0.0%</td>
@@ -238,7 +544,7 @@
         <td>11.7%</td>
     </tr>
     <tr>
-        <td>Llama-3.2-3B-Instruct</td>
+        <td><strong>Llama-3.2-3B-Instruct</strong></td>
         <td>21.4%</td>
         <td>42.0%</td>
         <td>0.0%</td>
@@ -247,7 +553,7 @@
         <td>10.4%</td>
     </tr>
     <tr>
-        <td>phi-4</td>
+        <td><strong>phi-4</strong></td>
         <td>20.8%</td>
         <td>43.8%</td>
         <td>0.0%</td>
@@ -256,7 +562,7 @@
         <td>10.3%</td>
     </tr>
     <tr>
-        <td>gpt-4.1-nano</td>
+        <td><strong>gpt-4.1-nano</strong></td>
         <td>12.8%</td>
         <td>38.7%</td>
         <td>0.0%</td>
@@ -265,7 +571,7 @@
         <td>10.0%</td>
     </tr>
     <tr>
-        <td>Mistral-Small-24B-Instruct-2501</td>
+        <td><strong>Mistral-Small-24B-Instruct-2501</strong></td>
         <td>15.8%</td>
         <td>23.0%</td>
         <td>0.0%</td>
@@ -274,7 +580,7 @@
         <td>8.8%</td>
     </tr>
     <tr>
-        <td>DeepSeek-R1-Distill-Llama-70B</td>
+        <td><strong>DeepSeek-R1-Distill-Llama-70B (1024)</strong></td>
         <td>8.7%</td>
         <td>39.8%</td>
         <td>0.0%</td>
@@ -283,7 +589,16 @@
         <td>8.4%</td>
     </tr>
     <tr>
-        <td>Ministral-8B-Instruct-2410</td>
+        <td><strong>Qwen3.5-2B (1024)</strong></td>
+        <td>0.0%</td>
+        <td>31.3%</td>
+        <td>0.0%</td>
+        <td>3.3%</td>
+        <td>0.5%</td>
+        <td>5.1%</td>
+    </tr>
+    <tr>
+        <td><strong>Ministral-8B-Instruct-2410</strong></td>
         <td>10.9%</td>
         <td>22.8%</td>
         <td>0.0%</td>
@@ -292,7 +607,7 @@
         <td>4.6%</td>
     </tr>
     <tr>
-        <td>Mistral-Small-3.1-24B-Instruct-2503</td>
+        <td><strong>Mistral-Small-3.1-24B-Instruct-2503</strong></td>
         <td>2.5%</td>
         <td>10.3%</td>
         <td>0.0%</td>
@@ -301,7 +616,7 @@
         <td>4.5%</td>
     </tr>
     <tr>
-        <td>Mixtral-8x22B-Instruct-v0.1</td>
+        <td><strong>Mixtral-8x22B-Instruct-v0.1</strong></td>
         <td>17.1%</td>
         <td>8.4%</td>
         <td>0.0%</td>
@@ -310,7 +625,7 @@
         <td>3.7%</td>
     </tr>
     <tr>
-        <td>Llama-3.2-1B-Instruct</td>
+        <td><strong>Llama-3.2-1B-Instruct</strong></td>
         <td>0.0%</td>
         <td>19.0%</td>
         <td>0.0%</td>
@@ -319,7 +634,7 @@
         <td>3.3%</td>
     </tr>
     <tr>
-        <td>Phi-3-mini-128k-instruct</td>
+        <td><strong>Phi-3-mini-128k-instruct</strong></td>
         <td>2.7%</td>
         <td>9.4%</td>
         <td>0.0%</td>
@@ -328,7 +643,7 @@
         <td>2.2%</td>
     </tr>
     <tr>
-        <td>Phi-3.5-MoE-instruct</td>
+        <td><strong>Phi-3.5-MoE-instruct</strong></td>
         <td>0.0%</td>
         <td>7.0%</td>
         <td>0.0%</td>
@@ -337,7 +652,7 @@
         <td>1.7%</td>
     </tr>
     <tr>
-        <td>Phi-4-mini-instruct</td>
+        <td><strong>Phi-4-mini-instruct</strong></td>
         <td>0.0%</td>
         <td>5.5%</td>
         <td>0.0%</td>
@@ -346,7 +661,7 @@
         <td>1.5%</td>
     </tr>
     <tr>
-        <td>Mixtral-8x7B-Instruct-v0.1</td>
+        <td><strong>Mixtral-8x7B-Instruct-v0.1</strong></td>
         <td>0.0%</td>
         <td>1.6%</td>
         <td>0.0%</td>
@@ -355,7 +670,7 @@
         <td>1.3%</td>
     </tr>
     <tr>
-        <td>Phi-3.5-mini-instruct</td>
+        <td><strong>Phi-3.5-mini-instruct</strong></td>
         <td>0.0%</td>
         <td>2.0%</td>
         <td>0.0%</td>
@@ -364,13 +679,31 @@
         <td>1.0%</td>
     </tr>
     <tr>
-        <td>Phi-3-medium-128k-instruct</td>
+        <td><strong>Qwen3.5-0.8B (1024)</strong></td>
         <td>0.0%</td>
         <td>0.0%</td>
         <td>0.0%</td>
         <td>2.3%</td>
         <td>0.3%</td>
         <td>0.7%</td>
+    </tr>
+    <tr>
+        <td><strong>Phi-3-medium-128k-instruct</strong></td>
+        <td>0.0%</td>
+        <td>0.0%</td>
+        <td>0.0%</td>
+        <td>2.3%</td>
+        <td>0.3%</td>
+        <td>0.7%</td>
+    </tr>
+    <tr>
+        <td><em>Walkthrough</em></td>
+        <td>100.0%</td>
+        <td>100.0%</td>
+        <td>100.0%</td>
+        <td>100.0%</td>
+        <td>58.2%</td>
+        <td>81.5%</td>
     </tr>
     </tbody>
 </table>

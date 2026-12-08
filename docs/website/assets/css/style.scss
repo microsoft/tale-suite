@@ -1,87 +1,62 @@
 ---
 ---
 
-@import "{{ site.theme }}";
+/* Theme of the TALES REALM @ EMNLP talk deck: white pages, ink text, teal accents, pale rounded cards, dark terminal cards */
+:root { --ink: #182D2C; --deep: #163C3B; --teal: #237C6B; --line: #CDDAD5; --mist: #F3F7F5; --mint: #E5F3EC; --muted: #536665; --cream: #FBF2E2; --amber: #A66C1B; --mono: Consolas, Menlo, monospace; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: var(--ink); font: 1.05rem/1.6 "Segoe UI", "Open Sans", sans-serif; }
+button { font: inherit; }
+a { color: var(--teal); text-decoration: none; }
+a:hover { text-decoration: underline; }
+img { max-width: 100%; height: auto; }
+h1, h2, h3 { font-weight: 600; line-height: 1.25; }
+pre { margin: 0; padding: 1rem 1.25rem; overflow: auto; border-radius: 12px; background: var(--deep); color: var(--mint); font: .85rem/1.5 var(--mono); }
+code { font-family: inherit; }
+#skip-to-content { position: absolute; top: -4rem; left: 1rem; padding: .5rem 1rem; border-radius: 8px; background: var(--ink); color: #fff; }
+#skip-to-content:focus { top: 1rem; }
 
-/* Tabs styling */
-.tab-container {
-    width: 100%;
-    margin-top: 20px;
-}
+/* Hero, laid out like the deck's title slide */
+.page-header { display: grid; grid-template-columns: 1fr 17rem; align-items: center; gap: 2rem; padding: 3rem max(1.5rem, calc(50% - 30.5rem)) 2.5rem; border-bottom: 8px solid var(--teal); }
+.affiliations { margin: 0 0 .75rem; color: var(--teal); font-size: .95rem; }
+.project-name { margin: 0; font-size: 4.5rem; line-height: 1; }
+.project-tagline { margin: .5rem 0 1rem; color: var(--teal); font-size: 1.6rem; font-weight: 400; }
+.authors { margin: 0; color: var(--muted); }
+.venue { width: fit-content; margin: 1rem 0 1.25rem; padding: .35rem .8rem; border-radius: 8px; background: var(--cream); color: var(--amber); font-size: .9rem; font-weight: 600; }
+.btn { display: inline-flex; align-items: center; vertical-align: middle; margin: 0 .5rem .5rem 0; padding: .5rem 1.1rem; border: 1px solid var(--line); border-radius: 10px; background: var(--mist); color: var(--ink); font-weight: 600; }
+.btn:hover { border-color: var(--teal); color: var(--teal); text-decoration: none; }
+.astra { border-color: var(--deep); background: var(--deep); color: var(--mint); font-family: var(--mono); }
+.astra::before { content: ">"; margin-right: .5em; }
+.astra:hover { background: var(--teal); color: #fff; }
+.terminal { padding: 1.5rem 1.75rem; border-radius: 16px; font-size: 1.1rem; line-height: 1.7; }
+.cursor { animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+.banner { grid-column: 1 / -1; justify-self: center; border-radius: 14px; }
+@media (max-width: 720px) { .page-header { grid-template-columns: 1fr; } }
 
-.tabs, .nested-tabs {
-    display: flex; /* Add flexbox display */
-    overflow: hidden;
-    border: 1px solid #ccc;
-    background-color: #f1f1f1;
-    border-radius: 4px 4px 0 0;
-    width: 100%; /* Ensure full width */
-}
+.main-content { max-width: 64rem; margin: 0 auto; padding: 2rem 1.5rem; }
+.main-content h2::after { content: ""; display: block; width: 3.5rem; height: 4px; margin-top: .6rem; background: var(--teal); }
+.headlines { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(24rem, 100%), 1fr)); gap: 1rem; margin-bottom: 2rem; }
+.headlines > div { padding: 1.25rem 1.5rem; border-radius: 16px; background: var(--mist); }
+.headlines h3 { margin: 0 0 .5rem; color: var(--teal); font-size: 1.15rem; }
+.headlines p { margin: 0; }
+.iframe-container iframe { display: block; border: 12px solid var(--deep); border-radius: 16px; }
+.site-footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
+.site-footer a { color: var(--muted); }
 
-.nested-tabs {
-    margin-bottom: 15px;
-}
-
-/* Shared styles for both main and nested tab buttons */
-.tab-button, .nested-tab-button {
-    background-color: inherit;
-    border: none;
-    outline: none;
-    cursor: pointer;
-    transition: 0.3s;
-    flex: 1; /* Make tabs grow evenly to fill space */
-    text-align: center; /* Center text in tabs */
-}
-
-/* Main tab button specific styles */
-.tab-button {
-    padding: 14px 16px;
-    font-size: 16px;
-}
-
-/* Nested tab button specific styles */
-.nested-tab-button {
-    padding: 10px 12px;
-    font-size: 14px;
-}
-
-.tab-button:hover, .nested-tab-button:hover {
-    background-color: #ddd;
-}
-
-.tab-button.active {
-    background-color: #157878;
-    color: white;
-}
-
-.nested-tab-button.active {
-    background-color: #1a9a9a; /* Slightly different color to distinguish */
-    color: white;
-}
-
-.tab-content {
-    display: none;
-    padding: 20px;
-    border: 1px solid #ccc;
-    border-top: none;
-    border-radius: 0 0 4px 4px;
-    width: 100%; /* Ensure content takes full width */
-}
-
-.tab-content.active {
-    display: block;
-}
-
-.nested-tab-content {
-    display: none;
-    padding: 10px 0;
-    border-top: none;
-    width: 100%; /* Ensure nested content takes full width */
-}
-
-.nested-tab-content.active {
-    display: block;
-}
+/* Tabs: a pale segmented bar with a teal active tab; nested tabs are underlined text */
+.tabs { display: flex; flex-wrap: wrap; gap: .25rem; padding: .3rem; border-radius: 12px; background: var(--mist); }
+.tab-button, .nested-tab-button { border: 0; background: none; color: var(--ink); font-weight: 600; cursor: pointer; }
+.tab-button { flex: auto; padding: .6rem 1rem; border-radius: 9px; }
+.tab-button:hover { background: var(--mint); }
+.tab-button.active { background: var(--teal); color: #fff; }
+.nested-tabs { display: flex; flex-wrap: wrap; gap: 0 1.75rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--line); }
+.nested-tab-button { margin-bottom: -1px; padding: .5rem 0; border-bottom: 3px solid transparent; color: var(--muted); font-size: .95rem; }
+.nested-tab-button:hover { color: var(--ink); }
+.nested-tab-button.active { border-bottom-color: var(--teal); color: var(--teal); }
+.tab-content, .nested-tab-content { display: none; }
+.tab-content { padding-top: 1.5rem; }
+.tab-content.active, .nested-tab-content.active { display: block; }
 
 #main-description {
     font-weight: normal;
@@ -92,7 +67,7 @@
 #main-description {
     font-size: 16px;
     line-height: 1.5;
-    color: #333;
+    color: var(--muted);
 }
 
 .author-tagline {
@@ -102,12 +77,11 @@
     margin-bottom: 20px;
 }
 
-.abstract-container {
-    background-color: #f5f5f5;
-    border-radius: 8px;
-    padding: 20px;
+.abstract-container, .environment-container {
+    background-color: var(--mist);
+    border-radius: 16px;
+    padding: 1.5rem 1.75rem;
     margin: 20px 0;
-    border-left: 4px solid #ddd;
 }
 
 .abstract-container h3 {
@@ -120,11 +94,11 @@
     line-height: 1.6;
 }
 
-.abstract-tagline {
-    text-align: center;
-    font-weight: bold;
-    color: #666;
-    margin-bottom: 20px;
+.abstract-tagline, .environment-tagline {
+    margin: 0 0 .75rem;
+    color: var(--teal);
+    font-size: 1.25rem;
+    font-weight: 600;
 }
 
 /* Table styling */
@@ -140,7 +114,7 @@
   }
   
   .model-scores th {
-    background-color: #157878;
+    background-color: var(--ink);
     color: white;
     text-align: left;
     padding: 10px;
@@ -150,15 +124,15 @@
   
   .model-scores td {
     padding: 8px 10px;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid var(--line);
   }
-  
+
   .model-scores tr:nth-child(even) {
-    background-color: #f2f2f2;
+    background-color: var(--mist);
   }
-  
+
   .model-scores tr:hover {
-    background-color: #e8f4f4;
+    background-color: var(--mint);
   }
   
   /* Responsive design for mobile */
@@ -172,21 +146,6 @@
     }
   }
 
-  .environment-container {
-    background-color: #f5f5f5;
-    border-radius: 8px;
-    padding: 20px;
-    margin: 20px 0;
-    border-left: 4px solid #157878;
-}
-
-.environment-tagline {
-    text-align: center;
-    font-weight: bold;
-    color: #157878;
-    margin-bottom: 20px;
-}
-
 .environment-container p:not(.environment-tagline) {
     margin-bottom: 0;
     line-height: 1.6;
@@ -195,7 +154,7 @@
 .cite-button {
     background: none;
     border: none;
-    color: #157878;
+    color: var(--teal);
     cursor: pointer;
     font-size: 0.8em;
     padding: 0 5px;
@@ -251,7 +210,7 @@
     position: absolute;  /* Use absolute instead of fixed */
     z-index: 1000;
     background-color: #fefefe;
-    border: 1px solid #ddd;
+    border: 1px solid var(--line);
     border-radius: 8px;
     box-shadow: 0 4px 8px rgba(0,0,0,0.2);
     width: 400px;
@@ -261,10 +220,7 @@
   
   /* Citation box styling */
   .citation-box {
-    background-color: #f9f9f9;
-    border: 1px solid #ddd;
-    border-radius: 4px;
-    padding: 10px;
+    border-radius: 12px;
     margin: 10px 0;
     max-height: 200px;
     overflow-y: auto;
@@ -274,7 +230,6 @@
     white-space: pre-wrap;
     word-wrap: break-word;
     margin: 0;
-    font-family: monospace;
     font-size: 12px;
   }
   
@@ -293,18 +248,18 @@
   
   .close-popup {
     cursor: pointer;
-    color: #888;
+    color: var(--muted);
     font-size: 18px;
     font-weight: bold;
   }
-  
+
   .close-popup:hover {
-    color: #333;
+    color: var(--ink);
   }
   
   /* Copy button styling */
   .copy-button {
-    background-color: #157878;
+    background-color: var(--teal);
     color: white;
     border: none;
     padding: 8px 16px;
@@ -314,19 +269,19 @@
     font-size: 14px;
     margin: 10px 0 0 0;
     cursor: pointer;
-    border-radius: 4px;
+    border-radius: 8px;
     transition: background-color 0.3s;
   }
-  
+
   .copy-button:hover {
-    background-color: #0b5c5c;
+    background-color: var(--deep);
   }
   
   /* Existing button styling */
   .cite-button {
     background: none;
     border: none;
-    color: #157878;
+    color: var(--teal);
     cursor: pointer;
     font-size: 0.8em;
     padding: 0 5px;
@@ -342,7 +297,7 @@
   .citation-notice {
     text-align: center;
     font-style: italic;
-    color: #555;
+    color: var(--muted);
     margin-bottom: 15px;
     font-size: 0.9em;
   }
@@ -363,7 +318,7 @@
   .image-caption {
     text-align: center;
     font-size: 0.85em;
-    color: #666;
+    color: var(--muted);
     margin-top: 5px;
     font-style: italic;
 }
@@ -412,8 +367,8 @@
   word-break: break-word;
   overflow-wrap: break-word;
   white-space: normal;
-  padding-top: 4px;
-  padding-bottom: 4px;
+  padding-top: 8px;
+  padding-bottom: 8px;
 }
 
 /* Progressive font size reduction for different screen sizes */
