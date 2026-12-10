@@ -3,10 +3,10 @@
     <thead>
     <tr>
         <th>Model</th>
-        <th>Textworld</th>
-        <th>Textworld Express</th>
-        <th>Alfworld</th>
-        <th>Scienceworld</th>
+        <th>TextWorld</th>
+        <th>TextWorld Express</th>
+        <th>ALFWorld</th>
+        <th>ScienceWorld</th>
         <th>Jericho</th>
         <th>TALES Score</th>
     </tr>
