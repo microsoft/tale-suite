@@ -284,7 +284,7 @@ description: Text Adventure Learning Environment Suite
     <div class="nested-tabs">
         <button class="nested-tab-button active" onclick="openNestedTab(event, 'tab6-subtab1')">Overview</button>
         <button class="nested-tab-button" onclick="openNestedTab(event, 'tab6-subtab2')">Per Framework</button>
-        <button class="nested-tab-button" onclick="openNestedTab(event, 'tab6-subtab3')">Jericho at 500 Steps</button>
+        <button class="nested-tab-button" onclick="openNestedTab(event, 'tab6-subtab3')">Jericho at 500 Steps <span class="tab-badge">gpt-6-astra · claude-opus-5.5</span></button>
     </div>
 
 <div id="tab6-subtab1" class="nested-tab-content active">

@@ -54,6 +54,7 @@ code { font-family: inherit; }
 .nested-tab-button { margin-bottom: -1px; padding: .5rem 0; border-bottom: 3px solid transparent; color: var(--muted); font-size: .95rem; }
 .nested-tab-button:hover { color: var(--ink); }
 .nested-tab-button.active { border-bottom-color: var(--teal); color: var(--teal); }
+.tab-badge { margin-left: .4rem; padding: .1rem .45rem; border-radius: 6px; background: var(--cream); color: var(--amber); font-size: .8rem; }
 .tab-content, .nested-tab-content { display: none; }
 .tab-content { padding-top: 1.5rem; }
 .tab-content.active, .nested-tab-content.active { display: block; }
