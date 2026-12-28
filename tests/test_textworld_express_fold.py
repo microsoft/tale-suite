@@ -3,7 +3,9 @@ import pytest
 from tales.textworld_express import twx_env
 
 
-@pytest.mark.parametrize("split, fold", [("train", "train"), ("valid", "dev"), ("test", "test")])
+@pytest.mark.parametrize(
+    "split, fold", [("train", "train"), ("valid", "dev"), ("test", "test")]
+)
 def test_reset_uses_same_fold_as_seed_selection(split, fold, monkeypatch):
     class Backend:
         def getValidSeedsTrain(self):
@@ -27,5 +29,6 @@ def test_reset_uses_same_fold_as_seed_selection(split, fold, monkeypatch):
     env = twx_env.TextWorldExpressEnv("coin", "", split=split)
     env.reset(seed=1)
     assert (backend.params["gameFold"], backend.params["seed"]) == (
-        fold, {"train": 3, "valid": 23, "test": 43}[split]
+        fold,
+        {"train": 3, "valid": 23, "test": 43}[split],
     )

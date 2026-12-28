@@ -23,6 +23,7 @@ class TextWorldExpressEnv(gym.Env):
         self.admissible_commands = admissible_commands
         self.env = twx.TextWorldExpressEnv(envStepLimit=np.inf)
         self.seeds = twx_data.get_seeds(split=split, env=self.env)
+        self.game_fold = "dev" if split == "valid" else split
         self.seed = self.seeds[0]
 
     def reset(self, *, seed=None, options=None):
@@ -31,7 +32,7 @@ class TextWorldExpressEnv(gym.Env):
 
         obs, info = self.env.reset(
             seed=self.seed,
-            gameFold="test",
+            gameFold=self.game_fold,
             gameName=self.game_name,
             gameParams=self.game_params,
             generateGoldPath=True,
