@@ -34,7 +34,8 @@ def main():
             path = logfile[:-3] if logfile.endswith(".gz") else logfile
             path, _ = os.path.splitext(path)
             _, agent, env_name, env_params = path.rsplit(os.path.sep, maxsplit=3)
-            admissible_command, game_seed = env_params.split("_")
+            # Current names append the step budget after the seed; older names do not.
+            admissible_command, game_seed, *_ = env_params.split("_", 2)
             admissible_command = bool(int(admissible_command[1]))
             agent = agent.split("_", maxsplit=1)[1]
 
