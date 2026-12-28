@@ -36,10 +36,13 @@ class RandomAgent(tales.Agent):
         }
 
     def act(self, obs, reward, done, info):
+        observation_tokens = self.token_counter(text=obs)
         stats = {
             "prompt": None,
             "response": None,
-            "nb_tokens": self.token_counter(text=obs),
+            "nb_tokens": observation_tokens,
+            "nb_tokens_prompt": observation_tokens,
+            "nb_tokens_response": 0,
         }
 
         if "admissible_commands" in info:

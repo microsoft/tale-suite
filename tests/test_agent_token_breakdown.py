@@ -3,10 +3,13 @@ import pytest
 from agents import random, walkthrough
 
 
-@pytest.mark.parametrize("module, cls", [
-    (random, random.RandomAgent),
-    (walkthrough, walkthrough.WalkthroughAgent),
-])
+@pytest.mark.parametrize(
+    "module, cls",
+    [
+        (random, random.RandomAgent),
+        (walkthrough, walkthrough.WalkthroughAgent),
+    ],
+)
 def test_observation_only_agent_reports_token_breakdown(monkeypatch, module, cls):
     monkeypatch.setattr(module, "get_token_counter", lambda: lambda *, text: len(text))
     agent = cls()
