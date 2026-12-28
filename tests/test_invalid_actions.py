@@ -8,18 +8,26 @@ import benchmark
 
 @pytest.mark.parametrize("replay", [False, True])
 @pytest.mark.parametrize("action, expected", [("take coin", 0), ("drop coin", 1)])
-def test_invalid_actions_use_commands_available_at_decision_time(replay, action, expected):
+def test_invalid_actions_use_commands_available_at_decision_time(
+    replay, action, expected
+):
     def info(actions):
         return {
-            "admissible_commands": actions, "score": 0, "max_score": 10,
-            "moves": 1, "feedback": "next room",
+            "admissible_commands": actions,
+            "score": 0,
+            "max_score": 10,
+            "moves": 1,
+            "feedback": "next room",
         }
 
     state = benchmark._make_state("room", info(["take coin"]))
     env = SimpleNamespace(step=lambda _: ("room", 0, False, info(["drop coin"])))
     stats = {
-        "prompt": None, "response": None, "nb_tokens": 0,
-        "nb_tokens_prompt": 0, "nb_tokens_response": 0,
+        "prompt": None,
+        "response": None,
+        "nb_tokens": 0,
+        "nb_tokens_prompt": 0,
+        "nb_tokens_response": 0,
     }
     agent = SimpleNamespace(history=[], act=lambda *args: (action, stats))
     run = SimpleNamespace(log=lambda *args, **kwargs: None)

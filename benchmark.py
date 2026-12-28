@@ -218,8 +218,8 @@ def replay_trajectory(
             f" ({state['info']['score']/state['info']['max_score']:.1%})"
         )
 
-        prev_obs, feedback = _step_env(env, state, action)
         _check_invalid(state, action, args.admissible_commands)
+        prev_obs, feedback = _step_env(env, state, action)
 
         # Verify replay fidelity.
         logged_obs = row.get("Observation")
@@ -314,8 +314,8 @@ def play_with_agent(
         if args.debug:
             breakpoint()
 
-        prev_obs, feedback = _step_env(env, state, action)
         _check_invalid(state, action, args.admissible_commands)
+        prev_obs, feedback = _step_env(env, state, action)
 
         msg = "{:5d}. Time: {:9.2f}\tScore: {:3d}\tMove: {:5d}\tAction: {:20s}"
         msg = msg.format(
