@@ -24,10 +24,13 @@ class WalkthroughAgent(tales.Agent):
             self.walkthrough = info.get("extra.walkthrough")[::-1]
 
     def act(self, obs, reward, done, info):
+        observation_tokens = self.token_counter(text=obs)
         stats = {
             "prompt": None,
             "response": None,
-            "nb_tokens": self.token_counter(text=obs),
+            "nb_tokens": observation_tokens,
+            "nb_tokens_prompt": observation_tokens,
+            "nb_tokens_response": 0,
         }
 
         if len(self.walkthrough) == 0:
